@@ -171,7 +171,8 @@ Quickly build and customize agents.
 - [OpenAgents](https://github.com/openagents-org/openagents) - Open-source platform for building AI agent networks with multi-protocol support (WebSocket, gRPC, HTTP, MCP, A2A) and multi-agent orchestration. ![GitHub Repo stars](https://img.shields.io/github/stars/openagents-org/openagents?style=social)
 - [ORCA Agent Skills](https://github.com/gfernandf/agent-skills) - Python framework with 122+ executable AI agent skills, YAML capability contracts, DAG scheduler, MCP server, and adapters for LangChain, CrewAI, and Semantic Kernel. ![GitHub Repo stars](https://img.shields.io/github/stars/gfernandf/agent-skills?style=social)
 - [Corellis](https://github.com/CorellisOrg/corellis) - Open-source multi-agent governance framework for OpenClaw. Goal decomposition (GoalOps), 4-layer memory system, fleet-wide learning, and approval workflows. Production-tested with 28 agents. ![GitHub Repo stars](https://img.shields.io/github/stars/CorellisOrg/corellis)
-
+- [WorldSeed](https://github.com/AIScientists-Dev/WorldSeed) - Multi-agent simulation engine with mechanically enforced world rules, per-agent information asymmetry, and a pluggable agent interface; ships example scenarios and a browser dashboard. ![GitHub Repo stars](https://img.shields.io/github/stars/AIScientists-Dev/WorldSeed?style=social)        
+    
 
 ## Benchmark/Evaluator
 
